@@ -1,5 +1,6 @@
 ## A*
 ressource principale: http://theory.stanford.edu/~amitp/GameProgramming/index.html
+mais aussi: https://fr.wikipedia.org/wiki/Algorithme_A*
 
 c'est un "best of both worlds" entre breadth-first et depth-first quand on connait les coordonnées de la sortie du labyrinthe; l'algorithme de Dijkstra n'en devient qu'un cas particulier (avec choix d'heuristique triviale pour l'estimation de la distance restante au but, donc généralement moins bon que d'autres choix)
 
