@@ -1,3 +1,5 @@
+## Explications visuelles très claires de BFS/Dijkstra/A*
+https://www.redblobgames.com/pathfinding/a-star/introduction.html
 ## Preuve de l'admissibilité et optimalité de A*
 *  preuve originale (article IEEE)
 https://web.archive.org/web/20160322055823/http://ai.stanford.edu/~nilsson/OnlinePubs-Nils/PublishedPapers/astar.pdf
