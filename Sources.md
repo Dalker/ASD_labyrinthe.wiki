@@ -10,3 +10,6 @@ http://ad-teaching.informatik.uni-freiburg.de/route-planning-ss2012/lecture-3.pd
 https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/BinomialHeaps.pdf
 ## Algorithmique en général
 https://www.cs.princeton.edu/~wayne/kleinberg-tardos/
+
+## Outils pour slides / vidéo
+* colormaps dans matplotlib: https://matplotlib.org/stable/gallery/color/colormap_reference.html#sphx-glr-gallery-color-colormap-reference-py
