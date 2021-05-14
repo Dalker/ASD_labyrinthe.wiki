@@ -6,7 +6,7 @@ https://web.archive.org/web/20160322055823/http://ai.stanford.edu/~nilsson/Onlin
 * preuve plus expliquée (slides Freiburg)
 http://ad-teaching.informatik.uni-freiburg.de/route-planning-ss2012/lecture-3.pdf
 
-## heap queue
+## implémentations de Priority Queues
 https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/BinomialHeaps.pdf
 ## Algorithmique en général
 https://www.cs.princeton.edu/~wayne/kleinberg-tardos/
