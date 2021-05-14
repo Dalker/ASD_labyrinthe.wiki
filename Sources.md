@@ -7,7 +7,8 @@ https://web.archive.org/web/20160322055823/http://ai.stanford.edu/~nilsson/Onlin
 http://ad-teaching.informatik.uni-freiburg.de/route-planning-ss2012/lecture-3.pdf
 
 ## Implémentations de Priority Queues
-https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/BinomialHeaps.pdf
+* complexité de différentes opérations: https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/BinomialHeaps.pdf  (dernière page)
+* module heapq dans Python: https://docs.python.org/3/library/heapq.html?highlight=heapq#module-heapq
 ## Algorithmique en général
 https://www.cs.princeton.edu/~wayne/kleinberg-tardos/
 
