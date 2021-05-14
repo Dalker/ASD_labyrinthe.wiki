@@ -21,6 +21,6 @@ http://ad-teaching.informatik.uni-freiburg.de/route-planning-ss2012/lecture-3.pd
 ## Algorithmique en général
 https://www.cs.princeton.edu/~wayne/kleinberg-tardos/
 
-## Outils pour slides / vidéo
+## Outils pour slides / vidéo / implémentation python
 * LaTeX beamer: https://www.overleaf.com/learn/latex/Beamer_Presentations:_A_Tutorial_for_Beginners_(Part_1)%E2%80%94Getting_Started
 * colormaps dans matplotlib: https://matplotlib.org/stable/gallery/color/colormap_reference.html#sphx-glr-gallery-color-colormap-reference-py
