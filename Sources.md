@@ -1,5 +1,8 @@
-* Preuve de l'admissibilité et optimalité de A*:
-* *  preuve originale (article IEEE)
+## Preuve de l'admissibilité et optimalité de A*
+*  preuve originale (article IEEE)
 https://web.archive.org/web/20160322055823/http://ai.stanford.edu/~nilsson/OnlinePubs-Nils/PublishedPapers/astar.pdf
-* * preuve plus expliquée (slides Freiburg)
+* preuve plus expliquée (slides Freiburg)
 http://ad-teaching.informatik.uni-freiburg.de/route-planning-ss2012/lecture-3.pdf
+
+## Algorithmique en général
+https://www.cs.princeton.edu/~wayne/kleinberg-tardos/
