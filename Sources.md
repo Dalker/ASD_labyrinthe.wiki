@@ -18,6 +18,9 @@ https://en.wikipedia.org/wiki/A*_search_algorithm
 * heuristique avec "landmarks" (slides Freiburg)
 http://ad-teaching.informatik.uni-freiburg.de/route-planning-ss2012/lecture-3.pdf
 
+## Complexité des structures de données de base de Python
+* https://wiki.python.org/moin/TimeComplexity
+
 ## Algorithmique en général
 https://www.cs.princeton.edu/~wayne/kleinberg-tardos/
 
