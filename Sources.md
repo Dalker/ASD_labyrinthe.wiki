@@ -13,6 +13,7 @@ https://en.wikipedia.org/wiki/A*_search_algorithm
 ## Implémentations de Priority Queues
 * complexité de différentes opérations: https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/BinomialHeaps.pdf  (dernière page)
 * module heapq dans Python: https://docs.python.org/3/library/heapq.html?highlight=heapq#module-heapq
+* explication visuelle de l'intérêt d'une implémentation "min binary heap": https://www.youtube.com/watch?v=AE5I0xACpZs
 
 ## Heuristiques particulières pour A*
 * heuristique avec "landmarks" (slides Freiburg)
